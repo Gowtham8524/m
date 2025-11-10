@@ -1,16 +1,15 @@
-# Exp-1 ATM & BANKING SYSTEM
+# Exp - 2 LIBRARY MANAGEMENT SYSTEM
 
 # AIM:
-
-To draw the UML diagram for atm & banking system.
+To design and draw UML diagrams for the LIBRARY MANAGEMENT SYSTEM
 
 # SRS (Procedure):
-Identify main actors like Customer, ATM Machine, and Bank Server.
-List key functions such as Withdraw Cash, Deposit, and Check Balance.
-Draw the Use Case Diagram linking actors with their actions.
-Create Class, Sequence, package, communication and Activity Diagrams to show structure and flow.
-Verify relationships and ensure the diagram shows the complete ATM process clearly.
-# DIAGRAMS:
+
+1. Identify the main actors such as **Librarian**, **Member**, and **Administrator**.
+2. Determine the main functions like **Add Books**, **Issue Books**, **Return Books**, and **Search Books**.
+3. Draw the **Use Case Diagram** linking actors with their respective actions.
+4. Develop **Class, Sequence, package, communication and Activity Diagrams** to show system structure and behavior.
+5. Review and verify all relationships to ensure the UML diagrams correctly represent the **Library Management System**.
 
 ◉ Use Case Diagram:
 <img width="1242" height="885" alt="image" src="https://github.com/user-attachments/assets/d0a39a4a-f312-4f20-a70f-6d8c098c81e5" />
@@ -48,5 +47,5 @@ Verify relationships and ensure the diagram shows the complete ATM process clear
 
 
 # RESULT:
+The UML diagrams for the Library Management System were successfully created
 
-thus the uml diagram for atm and banking system is verified successfully.
